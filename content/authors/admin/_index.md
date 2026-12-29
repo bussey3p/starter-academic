@@ -30,9 +30,9 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    - course: PhD in Criminology and Criminal Justice
-      institution: University of Nebraska Omaha
-      year: 2026
+    - course: PhD in Criminal Justice
+      institution: University of Cincinnati
+      year: 2027
     - course: MS in Criminal Justice
       institution: Radford University
       year: 2022
